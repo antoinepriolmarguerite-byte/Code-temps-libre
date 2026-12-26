@@ -5,5 +5,7 @@
     <TargetFramework>net5.0</TargetFramework>
     <RootNamespace>Jeu_mot_croisée</RootNamespace>
   </PropertyGroup>
-
+  <ItemGroup>
+    <None Update="Lettre.txt;Mots_Français.txt;*.csv" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
 </Project>
