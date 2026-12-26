@@ -8,12 +8,11 @@ namespace ProjetAutoEcoleS4.Services
 {
     internal class ClientService
     {
-        //Allez hop les interfaces, ça dégage !
         private List<Eleve> list_eleve;
         private IClientService view;
         private EleveDAO bdd_Eleve;
 
-        public ClientService() //On devrait le nommer Eleve service mais flemme <3
+        public ClientService()
         {
             list_eleve = new List<Eleve>();
             IClientService view = new IClientService();
