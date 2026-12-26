@@ -1,6 +1,5 @@
 ﻿// See https://aka.ms/new-console-template for more information
 
-//using MySqlX.XDevAPI;
 using System;
 using MySql.Data.MySqlClient;
 using ProjetAutoEcoleS4.Models;
@@ -19,7 +18,6 @@ Console.WriteLine(db.TestConnection());
 Console.WriteLine("\n==========UTILITÉ FONCTIONNEMENT===========");
 //==========UTILITÉ FONCTIONNEMENT===========
 
-//Eleve bonjour = new Eleve("Salut");
 Console.WriteLine("================ Projet 2026 AutoEcole ================");
 string a;
 Console.WriteLine("\n\n");
@@ -84,7 +82,4 @@ switch (a)
         Console.WriteLine("Le kilométrage du véhicule " + vehicule.marque + " " + vehicule.modele + " est de : " + 0 + "km");
          break;
 }
-//Database conn = new Database("3312","");//D'abord le port puis le mdp
-//Console.WriteLine(conn.TestConnection());
 Console.ReadKey();
-//HUIEFRHFZHFZIH
