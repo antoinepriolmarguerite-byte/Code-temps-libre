@@ -11,7 +11,7 @@ namespace ProjetAutoEcoleS4.Data
 {
     internal class EleveDAO
     {
-        public void Ajouter(Eleve e, string port, string password) //MON GROS CACA respectez ce commentaire, c'est le 1er push de Bastien
+        public void Ajouter(Eleve e, string port, string password)
         {
             Database conn = new Database(port, password);
             using (MySqlConnection cn = conn.GetConnection())
