@@ -1,6 +1,6 @@
 # Projets C#
 
-Applications console en C# (.NET 5).
+Applications console en C#.
 Pour lancer un projet : ouvrir son fichier .slnx dans Visual Studio, puis F5.
 
 ## Fourmi de Langton
