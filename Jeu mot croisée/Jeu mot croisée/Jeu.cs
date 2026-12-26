@@ -37,7 +37,7 @@ namespace Jeu_mot_croisée
             {
                 //choix pour matrice prédéfini
                 // Dossier où se trouvent tes fichiers CSV
-                string dossier = "AppDomain.CurrentDomain.BaseDirectory";
+                string dossier = AppDomain.CurrentDomain.BaseDirectory;
 
                 // Récupération de tous les fichiers .csv
                 string[] fichiers = Directory.GetFiles(dossier, "*.csv");
